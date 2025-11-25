@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Mas - Penjualan Online</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #444;
+        }
+        nav a {
+            color: white;
+            padding: 1rem;
+            text-decoration: none;
+            display: block;
+        }
+        nav a:hover {
+            background-color: #555;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+        .product {
+            background-color: white;
+            border: 1px solid #ddd;
+            padding: 1rem;
+            text-align: center;
+            border-radius: 5px;
+        }
+        .product img {
+            max-width: 100%;
+            height: auto;
+        }
+        .product h3 {
+            margin: 0.5rem 0;
+        }
+        .product p {
+            color: #666;
+        }
+        .product button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+            border-radius: 3px;
+        }
+        .product button:hover {
+            background-color: #218838;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+            }
+            .products {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Selamat Datang di Toko Mas</h1>
+        <p>Tempat Terbaik untuk Belanja Kebutuhan Anda</p>
+    </header>
+    <nav>
+        <a href="#home">Beranda</a>
+        <a href="#products">Produk</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#contact">Kontak</a>
+    </nav>
+    <div class="container">
+        <section id="home">
+            <h2>Beranda</h2>
+            <p>Toko Mas menyediakan berbagai produk berkualitas dengan harga terjangkau. Jelajahi koleksi kami!</p>
+        </section>
+        <section id="products">
+            <h2>Produk Unggulan</h2>
+            <div class="products">
+                <div class="product">
+                    <img src="emas 1.jpg" alt="Produk 1">
+                    <h3>Produk 1</h3>
+                    <p>Harga: Rp 100.000</p>
+                    <button>Beli Sekarang</button>
+                </div>
+                <div class="product">
+                    <img src="emas 2.jpg" alt="Produk 2">
+                    <h3>Produk 2</h3>
+                    <p>Harga: Rp 150.000</p>
+                    <button>Beli Sekarang</button>
+                </div>
+                <div class="product">
+                    <img src="emas 3.jpg" alt= "produk 3"
+                  <h3> Produk 3</h3>
+                    <p>Harga: Rp 200.000</p>
+                    <button>Beli Sekarang</button>
+                </div>
+                <div class="product">
+                    <img src="emas 4.jpg" alt="Produk 4">
+                    <h3>Produk 4</h3>
+                    <p>Harga: Rp 250.000</p>
+                    <button>Beli Sekarang</button>
+                </div>
+            </div>
+        </section>
+        <section id="about">
+            <h2>Tentang Kami</h2>
+            <p>Toko Mas adalah toko online yang berkomitmen untuk memberikan pelayanan terbaik kepada pelanggan. Kami menawarkan berbagai produk dari elektronik hingga kebutuhan sehari-hari.</p>
+        </section>
+        <section id="contact">
+            <h2>Kontak</h2>
+            <p>NAMA:FELY FEBRIANA ABSEN 11 XI TKJ 1</p>
+            <p>Telepon: 088812732740</p>
+        </section>
+    </div>
+    <footer>
+        <p>&copy; 2023 Toko Mas. Semua Hak Dilindungi.</p>
+    </footer>
+</body>
+</html>
